@@ -1,0 +1,12 @@
+/*
+  Content-Security-Policy: default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com https://code.tidio.co data:; script-src 'self' 'unsafe-inline' https://code.tidio.co https://www.googletagmanager.com; img-src 'self' data: https://cdnjs.cloudflare.com https://unpkg.com https://code.tidio.co https://avatars.tidiochat.com https://tidio-images-messenger.s3.us-east-1.amazonaws.com; media-src https://code.tidio.co; connect-src 'self' https://sentry-new.tidio.co https://socket.tidio.co wss://socket.tidio.co https://uploads.tidio.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; frame-src https://*.tidio.co https://*.tidiochat.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+
+/assets/*
+  Cache-Control: public, max-age=86400
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600
